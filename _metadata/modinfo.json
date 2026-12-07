@@ -1,0 +1,25 @@
+{
+    "name": "Sk-signalling system",
+    "summary": "Signals which are mounted to the walls in tunnels.",
+    "description": "Hv and Ks tunnel signals for placement in the tunnel, available between 1978 and 1998 (Hv) and from 1998 (Ks).",
+    "localization" : {
+        "de": {
+            "name": "Sk-Signalsystem",
+            "summary": "Signale, die versuchsweise auf der Strecke Augsburg-Donauwörth aufgestellt wurden.",
+            "description": "Die Signalkombination (Sk) ist ein testweise entwickeltes Signalsystem der Deutschen Bundesbahn aus den 1970er Jahren. Statt wie beim H/V-System für Haupt- und Vorsignalbegriff an einem Mast getrennte Signalschirme zu verwenden, wird bei den Sk-Signalen lediglich ein Signalschirm gebraucht. Für die Hauptsignale behielt man die bisherigen Signalschirme bei; reine Sk-Vorsignale sind in Fahrtrichtung Donauwörth mit rechteckigen Signalschirmen ausgestattet; in der Gegenrichtung werden runde Signalschirme verwendet."
+        }
+    },
+    "authors": [
+        {
+            "name": "ModWerkstatt",
+            "role": "CREATOR"
+        }
+    ],
+    "tags": [
+        "Signal"
+    ],
+	"dependencies": [
+		"6410801"
+    ],
+    "url": "https://modwerkstatt.com/downloads/tpf3/tunnelsignale-hv-ks"
+}

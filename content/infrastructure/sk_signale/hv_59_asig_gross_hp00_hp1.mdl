@@ -1,0 +1,250 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 0.52041, 0, 8.01927, },
+			bbMin = { -0.47245, -2.35487, -1.72253, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 0.49643, 1.17744, 4.8709, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.02398, -1.17744, 3.14837, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "mat/sk_59_signal_masten_neu.mtl", "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/Mast_lang_lod0.msh",
+							name = "Mast Lang",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/sk_signale_mastschild.mtl", },
+							mesh = "msh/sk_mastschild_m_r_lod0.msh",
+							name = "sk_mastschild_klein_rot_outlined",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, 1.91, -9.46, -0.075, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten_neu.mtl", },
+							mesh = "msh/sk_59_schirm_hs_lod0.msh",
+							name = "sk_59_schirm_hs",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, 0.0055, 2.02733, 0, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten_neu.mtl", },
+							mesh = "msh/sk_59_halter_schirm_unten_lod0.msh",
+							name = "sk_59_schirm_hs",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/einzeloptik_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.20132, 0, 6.82524, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/einzeloptik_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.20132, 0, 5.80524, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/einzeloptik_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.2032, 0.14, 6.55524, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/einzeloptik_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.2032, -0.14, 6.55524, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/sh1_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.17132, 0, 6.14524, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/Zs1_lod0.msh",
+							name = "Zs 1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.31, 0, 5.18672, 1, },
+						},
+						{ 
+							materials = { "mat/sk_signale_misc.mtl", },
+							mesh = "msh/ks_pzb_1000.msh",
+							name = "ks_pzb_1000_11",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1.55, 0.3533, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "ani/switch_back_hv_red_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "ani/switch_forward_hv_red_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "mat/licht.mtl", },
+							mesh = "msh/Licht_Hs_rot_lod0.msh",
+							name = "Licht rot",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.16104, -0.13708, 6.5368, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "ani/switch_back_hv_red_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "ani/switch_forward_hv_red_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "mat/licht.mtl", },
+							mesh = "msh/Licht_Hs_rot_lod0.msh",
+							name = "Licht rot",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.16104, 0.13708, 6.5368, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "ani/switch_forward_hv_green_long_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "ani/switch_back_hv_green_short_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "mat/licht.mtl", },
+							mesh = "msh/Licht_Hs_gruen_lod0.msh",
+							name = "Licht grün",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.16104, 0, 6.8054, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -2.5, -0.3333, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 90,
+			},
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "mat/sk_59_signal_masten_neu.mtl", "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/Mast_lang_lod0.msh",
+							name = "Mast",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/sk_signale_mastschild.mtl", },
+							mesh = "msh/sk_mastschild_m_r_lod0.msh",
+							name = "sk_mastschild_klein_rot_outlined",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, 1.91, -9.46, -0.075, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten_neu.mtl", },
+							mesh = "msh/sk_59_schirm_hs_lod0.msh",
+							name = "sk_59_schirm_hs",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, 0.0055, 2.02733, 0, 1, },
+						},
+						{ 
+							materials = { "mat/sk_59_signal_masten.mtl", },
+							mesh = "msh/Zs1_lod0.msh",
+							name = "Zs 1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.31, 0, 5.06972, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "ani/off.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "ani/on.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "mat/licht.mtl", },
+							mesh = "msh/Licht_Hs_rot_lod0.msh",
+							name = "Licht rot",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.16104, -0.13708, 6.5368, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "ani/off.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "ani/on.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "mat/licht.mtl", },
+							mesh = "msh/Licht_Hs_rot_lod0.msh",
+							name = "Licht rot",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.16104, 0.13708, 6.5368, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "ani/on.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "ani/off.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "mat/licht.mtl", },
+							mesh = "msh/Licht_Hs_gruen_lod0.msh",
+							name = "Licht grün",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.16104, 0, 6.8054, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -2.5, -0.3333, 1, },
+				},
+				visibleFrom = 90,
+				visibleTo = 500,
+			},
+		},
+		metadata = { 
+		},
+		version = 2,
+	}
+end

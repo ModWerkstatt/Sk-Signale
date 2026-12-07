@@ -1,0 +1,43 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 0.63, 0.25, 0.9, },
+			bbMin = { 0.16, -0.25, 0.18, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 0.235, 0.25, 0.36, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.395, 0, 0.54, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_misc.mtl", },
+							mesh = "/ks_signale/halter/msh/ks_halter_box_fm.msh",
+							name = "ks_halter_box_fm_1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.038, 0, -0.6, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 300,
+			},
+		},
+		metadata = { 
+			availability = { 
+				yearFrom = 1993,
+				yearTo = 0,
+			},
+			cost = { 
+				price = -1,
+			},
+		},
+		version = 2,
+	}
+end

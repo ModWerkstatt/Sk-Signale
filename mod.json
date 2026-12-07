@@ -1,0 +1,40 @@
+{
+    "dependencies": [
+        {
+            "mod": {
+                "modId": "mw_signalkomponenten",
+                "revisionMin": 5,
+                "revisionMax": -1
+            },
+            "modInfo": {
+                "displayName": "ModWerkstatt Signal Components",
+                 "url": "https://modwerkstatt.com/downloads/tpf3/signalkomponenten"
+            },
+            "loadBefore": true,
+            "optional": false
+        }
+    ],
+    "incompatibilities": [
+        {
+            "mod": {
+                "modId": "signal_distance_1",
+                "revisionMin": 1,
+                "revisionMax": -1
+            }
+        }
+    ],
+    "modId": "mw_sk_signale",
+    "params": null,
+    "postRunScript": {
+        "fileName": ""
+    },
+    "preRunScript": {
+        "fileName": ""
+    },
+    "revision": 4,
+    "runScript": {
+        "fileName": ""
+    },
+    "severityAdd": "None",
+    "severityRemove": "Warning"
+}

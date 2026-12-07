@@ -1,0 +1,214 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 0.52, 3, 10.019, },
+			bbMin = { -0.47, -3.3, -1.72, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 0.496, 1.177, 4.87, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.023, -1.177, 3.148, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mast.mtl", },
+							mesh = "/railroad/sk_signale/msh/Mast_5_1_mast_lod0.msh",
+							name = "Mast",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mastschild.mtl", },
+							mesh = "/railroad/sk_signale/msh/sk_mastschild_g_m_lod0.msh",
+							name = "sk_mastschild_groß_msig",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, 1.93101, -9.46, -0.25, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_misc.mtl", },
+							mesh = "/ks_signale/kaesten/msh/ks_box_gross.msh",
+							name = "ks_box_gross_3",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.08, 0, -0.1, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_misc.mtl", },
+							mesh = "/ks_signale/kaesten/msh/ks_box_gross.msh",
+							name = "ks_box_gross_4",
+							transf = { -1, -6.27833e-07, 0, 0, 6.27833e-07, -1, 0, 0, 0, 0, 1, 0, 0.08, 0, -0.1, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mast.mtl", },
+							mesh = "/railroad/einheitsbauform/msh/Doppeloptik_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.25, 0, 5.9, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mast.mtl", },
+							mesh = "/railroad/einheitsbauform/msh/Doppeloptik_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.25, 0, 5, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mast.mtl", },
+							mesh = "/railroad/einheitsbauform/msh/Zs1_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.5, 0.01, 4.43, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mast_neu.mtl", },
+							mesh = "/railroad/sk_signale/msh/zsa_oben_angewinkelt_lod0.msh",
+							name = "Zsa oben",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, -0.71, 0, 3.9968, 1, },
+						},
+						{ 
+							materials = { "/railroad/HV_51/mat/mast_strecke.mtl", },
+							mesh = "/railroad/HV_51/msh/zsa_schirm_oben_lod0.msh",
+							name = "Zs 1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.65, 0, 3.97, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mast_neu.mtl", },
+							mesh = "/railroad/sk_signale/msh/zsa_sk_halter_vorne_lod0.msh",
+							name = "Zs 1",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, -0.11, -0.005, 3.64, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_misc.mtl", },
+							mesh = "/ks_signale/misc/msh/ks_pzb_1000.msh",
+							name = "PZB",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1.2, 0.32, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_forward_hv_green_long_optik_b.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_back_hv_green_short_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "/railroad/sk_signale/mat/sk_zs3v_4.mtl", },
+							mesh = "/railroad/HV_51/msh/zsa_display_lod0.msh",
+							name = "Licht grün",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.6, 0, 4, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_back_hv_red_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_forward_sk_red_optik_a.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "/railroad/HV_51/mat/licht.mtl", },
+							mesh = "/railroad/HV_51/msh/Licht_Hs_rot_lod0.msh",
+							name = "Licht Hs rot",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.19, 0.1, 5.88, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_forward_sk_green_long_optik_a.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_forward_sk_green_short_optik_a.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "/railroad/HV_51/mat/licht.mtl", },
+							mesh = "/railroad/HV_51/msh/Licht_Hs_gelb_lod0.msh",
+							name = "Licht Hs grün",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.19, 0.1, 4.975, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_forward_sk_green_long_optik_b.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_back_hv_green_short_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "/railroad/HV_51/mat/licht.mtl", },
+							mesh = "/railroad/HV_51/msh/Licht_Hs_gruen_lod0.msh",
+							name = "Licht Hs grün",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.19, -0.088, 4.975, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -2.15, -0.3, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 300,
+			},
+		},
+		metadata = { 
+			SkSignale = { 
+				Kl = false,
+				Sh1 = false,
+				Zs1 = false,
+				Zs6 = false,
+				hp59 = false,
+				hp69 = true,
+				hpkp = false,
+				mg = true,
+				mk = true,
+				mo = false,
+				side = "right",
+				special = false,
+				vsig69 = false,
+				vsigrund = false,
+				waypoint = false,
+				wied = false,
+				zs3Zs3v = true,
+			},
+			availability = { 
+				yearFrom = 1977,
+				yearTo = 1980,
+			},
+			category = { 
+				categories = { "Sk_msig_v1_5_1m_mastschild_gross", },
+			},
+			cost = { 
+				price = 5000,
+			},
+			description = { 
+				description = _("Sk-Signal: str_msig_v1 - kann Hp0 und str_sk1str_zs3_xstr_zs3v_4 zeigen. strB_mschild_g_mstrB_rechts"),
+				name = _("Sk-Signal: str_msig_v1, Hp0/str_sk1str_zs3_xstr_zs3v_4str_rechts"),
+			},
+			signal = { 
+				soundevent = "",
+				type = "PATH_SIGNAL",
+				upright = true,
+			},
+		},
+		version = 2,
+	}
+end

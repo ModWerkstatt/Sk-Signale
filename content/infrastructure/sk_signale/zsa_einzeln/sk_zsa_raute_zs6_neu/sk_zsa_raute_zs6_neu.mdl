@@ -1,0 +1,118 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 0.52, 3, 10.019, },
+			bbMin = { -0.47, -3.3, -1.72, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 0.496, 1.177, 4.87, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.023, -1.177, 3.148, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_zsa_einzeln_neu.mtl", },
+							mesh = "/railroad/HV_51/msh/sockel_lod0.msh",
+							name = "Mast",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_zsa_einzeln_neu.mtl", },
+							mesh = "/railroad/HV_51/msh/mast_lod0.msh",
+							name = "Mast",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1.02, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_zsa_einzeln_neu.mtl", },
+							mesh = "/railroad/HV_51/msh/halterung_siemens_lod0.msh",
+							name = "Doppeloptik",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.01, 0, 3.67, 1, },
+						},
+						{ 
+							materials = { "/railroad/sk_signale/mat/sk_signale_mast_neu.mtl", },
+							mesh = "/railroad/sk_signale/msh/zsa_oben_angewinkelt_lod0.msh",
+							name = "Kasten",
+							transf = { 100, 0, 0, 0, 0, -1.62921e-05, -100, 0, 0, 100, -1.62921e-05, 0, -0.09, 0, 3.962, 1, },
+						},
+						{ 
+							materials = { "/railroad/HV_51/mat/mast_strecke.mtl", },
+							mesh = "/railroad/HV_51/msh/ZSA_Schirm_quadrat_lod0.msh",
+							name = "Zs 6",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.045, 0, 3.962, 1, },
+						},
+						{ 
+							animations = { 
+								green = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_forward_hv_green_long_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+								red = { 
+									params = { 
+										id = "/kaleut_ks_signale_1/switch_back_hv_green_short_optik.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "/railroad/zusatzanzeiger/mat/hv_zs6.mtl", },
+							mesh = "/railroad/HV_51/msh/zsa_display_lod0.msh",
+							name = "Licht grün",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.031, 0, 3.95, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -2.15, -0.37, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 300,
+			},
+		},
+		metadata = { 
+			SkSignale = { 
+				Kl = false,
+				Sh1 = false,
+				Zs1 = false,
+				Zs6 = true,
+				hp59 = false,
+				hp69 = false,
+				hpkp = false,
+				mg = false,
+				mk = false,
+				mo = false,
+				side = "right",
+				special = false,
+				vsig69 = false,
+				vsigrund = false,
+				waypoint = false,
+				wied = false,
+				zs3Zs3v = false,
+			},
+			availability = { 
+				yearFrom = 1977,
+				yearTo = 0,
+			},
+			category = { 
+				categories = { "Mw Zusatzanzeiger", },
+			},
+			cost = { 
+				price = 5000,
+			},
+			description = { 
+				description = _("gealterter Zusatzanzeiger an Mast fr Zsa"),
+				name = _("ZSA Raute Zs6 | gealtert"),
+			},
+			signal = { 
+				soundevent = "",
+				type = "WAYPOINT",
+				upright = true,
+			},
+		},
+		version = 2,
+	}
+end
